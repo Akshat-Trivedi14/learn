@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Interview Prep</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#contents">Interview Prep</a>
+      <input id="search" type="search" placeholder="Search questions and answers" aria-label="Search questions and answers">
+    </div>
+  </header>
+  <main>
+    <nav id="crumbs" aria-label="Breadcrumb"></nav>
+    <h1 id="title"></h1>
+    <div id="summary"></div>
+    <div id="toolbar" hidden>
+      <div id="filters" role="group" aria-label="Filter questions"></div>
+      <div class="bulk">
+        <button id="expand">Open all</button>
+        <button id="collapse">Close all</button>
+      </div>
+    </div>
+    <p id="status" class="muted" role="status">Loading…</p>
+    <div id="view"></div>
+    <nav id="pager" aria-label="Previous and next"></nav>
+    <footer>Questions were reported by candidates, except those marked “Likely”. Answers are study notes written by an AI model and not individually fact-checked, so verify anything important in the official documentation.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
